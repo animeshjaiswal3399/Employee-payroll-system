@@ -22,7 +22,7 @@ The project uses Object-Oriented Programming (OOP), functions, calculations, and
 5. Calculates 10% tax if gross salary is above Rs. 50,000.
 6. Calculates the final net salary.
 7. Displays a complete salary payslip.
-8. Saves payslips in payroll.txt.
+8. Saves payslips in a pdf file.
 9. Supports multiple employees.
 10. Validates incorrect inputs.
 5. Salary Calculation
