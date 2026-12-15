@@ -13,7 +13,7 @@ and file handling.
 
 The program calculates overtime pay, manager bonuses, Provident Fund
 (PF), tax deductions, and net salary. It also saves each payslip to a
-file named `payroll.txt`.
+pdf file.
 
 ## 2. Objectives
 
@@ -22,7 +22,7 @@ file named `payroll.txt`.
 -   Apply overtime, bonus, PF, and tax rules.
 -   Validate salary and overtime inputs.
 -   Allow the user to process multiple employees.
--   Display payslips and save them to a text file.
+-   Display payslips and save them to a pdf file.
 
 ## 3. Salary Calculation Rules
 
@@ -132,14 +132,14 @@ the project statement.
 5.  Enter the employee or manager details when prompted.
 
 6.  View the calculated payslip in the console. The program should save
-    payslips to `payroll.txt`.
+    payslips to pdf file.
 
 ## 9. Output File
 
 The program stores the generated payslips in:
 
 ``` text
-payroll.txt
+pdf file
 ```
 
 The file is created when the program saves the payslips. Each payslip
